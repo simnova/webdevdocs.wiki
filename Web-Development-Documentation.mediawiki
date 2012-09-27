@@ -1,0 +1,4 @@
+
+Useful notes for web development
+* [[.NET-backbone.js-setup-procedure|.NET backbone.js Setup Procedure]]
+* [[.NET-performance-optimization-settings|.NET Performance Optimization Settings]]
