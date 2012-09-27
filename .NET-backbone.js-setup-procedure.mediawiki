@@ -6,6 +6,10 @@
 ### Install grunt : npm install -g grunt
 ### Install backbone boilerplate : npm install -g bbb
 ### Install styledocco : npm install -g styledocco
+### Install yuidocs : npm -g install yuidocjs
+## If you already installed the above before, be sure it is up to date by running an update
+### Update Node: npm update -g n
+### Update Globacl Packages : npm update -g
 # Install [http://rubyinstaller.org/ ruby]
 ## Select all of the following: 
 ### Install Tcl/Tk supprt
