@@ -1,0 +1,57 @@
+=== Prerequisites ===
+# Install [http://nuget.org/ NuGet]
+# Install [http://www.asp.net/mvc/mvc4 ASP.NET MVC 4] using web platform installer 
+# Install [http://nodejs.org/ node ]
+## Install the following by typing the commands in a command prompt:
+### Install grunt : npm install -g grunt
+### Install backbone boilerplate : npm install -g bbb
+### Install styledocco : npm install -g styledocco
+# Install [http://rubyinstaller.org/ ruby]
+## Select all of the following: 
+### Install Tcl/Tk supprt
+### Add Ruby executables to your PATH 
+### Associate .rb and .rbw with this Ruby installation
+## Install the following by typing the commands in a command prompt:
+### Ensure Ruby is up to date: gem update --system
+### Install Compass:  gem install compass
+
+=== Setup Procedure ===
+# Create New MVC4 Project
+## Update all defalut libraries (EF/jquery/Modernizr/etc..)
+
+# Create Area
+## Create folder in area, Content
+## open folder in windows explorer
+## navigate to folder in the command prompt
+### issue command: bbb init
+### issue command: bbb debug
+### issue command: bbb release
+## Create file called "CreateDocs.bat" in the assets sub direcorty under Content
+### Add the following line in the batch file: <br/>styledocco -n "projectStyles" -o cssDocs css\<<your css file>>.css
+## navigate to root directory of solution, create file called "watch_sass_template.bat"
+### Add the following lines in the batch file: <br/>cd %CD%\msbbb\Areas\Template\Content<br/>compass watch
+### Copy the batch file and rename "Template" to match the area of the website you are working with.
+
+=== Development Procedures ===
+# CSS Editing
+## Use StyleDocco for to create examples for styles
+## Generate docs by clicking on CreateDocs.bat in the assets directory.
+## Use SCSS / Compass where makes sense (currently used for sprites)
+### Run ms-bbb\msbbb\watch_sass_msbbb.bat to watch for changes in SCSS files to automatically generate CSS
+
+
+
+
+
+=== Helpful Links: ===
+
+
+* [http://backbonejs.org backbone.js] - What we build our apps on
+** [https://github.com/backbone-boilerplate/grunt-bbb grunt-bbb] - Build tasks for Backbone
+** [https://github.com/tbranyen/backbone-boilerplate/wiki backbone boilerplate] - Nice framework for setting up backbone
+* [http://underscorejs.org/ underscore.js] - Handy utility
+* [http://compass-style.org/ compass] - CSS Generation +++
+* [http://sass-lang.com/ sass] - CSS Generation
+* [http://jacobrask.github.com/styledocco/ styledocco] - Stylesheet Documentation
+* [http://www.requirejs.org/ require.js] - How we load scripts
+* [http://pivotal.github.com/jasmine/ jasmine] - How we test Javascript
