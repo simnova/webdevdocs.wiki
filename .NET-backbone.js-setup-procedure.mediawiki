@@ -3,13 +3,13 @@
 # Install [http://www.asp.net/mvc/mvc4 ASP.NET MVC 4] using web platform installer 
 # Install [http://nodejs.org/ node ]
 ## Install the following by typing the commands in a command prompt:
-### Install grunt : npm install -g grunt
-### Install backbone boilerplate : npm install -g bbb
-### Install styledocco : npm install -g styledocco
-### Install yuidocs : npm -g install yuidocjs
+### Install grunt : <pre>npm install -g grunt</pre>
+### Install backbone boilerplate : <pre>npm install -g bbb</pre>
+### Install styledocco : <pre>npm install -g styledocco</pre>
+### Install yuidocs : <pre>npm -g install yuidocjs</pre>
 ## If you already installed the above before, be sure it is up to date by running an update
-### Update Node: npm update -g n
-### Update Globacl Packages : npm update -g
+### Update Node: <pre>npm update -g n</pre>
+### Update Global Packages: <pre>npm update -g</pre>
 # Install [http://rubyinstaller.org/ ruby]
 ## Select all of the following: 
 ### Install Tcl/Tk supprt
@@ -30,8 +30,10 @@
 ### issue command: bbb init
 ### issue command: bbb debug
 ### issue command: bbb release
-## Create file called "CreateDocs.bat" in the assets sub direcorty under Content
-### Add the following line in the batch file: <br/>styledocco -n "projectStyles" -o cssDocs css\<<your css file>>.css
+## Create file called "create_css_docs.bat" in the Content directory
+### Add the following line in the batch file: <pre>styledocco -n "projectStyles" -o assets\cssDocs assets\css\<<your css file>>.css</pre>
+## Create file called "create_js_docs.bat" in the Content directory
+### Add the following line in the batch file: <pre>yuidoc .</pre>
 ## navigate to root directory of solution, create file called "watch_sass_template.bat"
 ### Add the following lines in the batch file: <br/>cd %CD%\msbbb\Areas\Template\Content<br/>compass watch
 ### Copy the batch file and rename "Template" to match the area of the website you are working with.
@@ -57,5 +59,6 @@
 * [http://compass-style.org/ compass] - CSS Generation +++
 * [http://sass-lang.com/ sass] - CSS Generation
 * [http://jacobrask.github.com/styledocco/ styledocco] - Stylesheet Documentation
+* [http://yui.github.com/yuidoc/ yuidocs] - Javascript Documentation
 * [http://www.requirejs.org/ require.js] - How we load scripts
 * [http://pivotal.github.com/jasmine/ jasmine] - How we test Javascript
