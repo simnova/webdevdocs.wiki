@@ -23,6 +23,7 @@ Development Machine Setup:
 * Password Generation : [http://pwgen-win.sourceforge.net/ PWGen-win]
 * Log Analysis : [http://www.microsoft.com/en-us/download/details.aspx?id=24659 LogParser]
 * Web : [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here]
+* Music : [http://www.apple.com/itunes/affiliates/download/]
 
 Services:
 
