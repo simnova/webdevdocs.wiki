@@ -17,11 +17,15 @@ Development Machine Setup:
 
 Services:
 
-* Testing Email : [http://litmus.com Litmus]
 * Testing Web Pages : [https://spoon.net/browsers/ Spoon.net]
 * Bug Tracking : [http://www.jetbrains.com/youtrack/ YouTrack Hosted]
 * Source Control : Github
 * Task Management : [https://trello.com/ Trello]
-* Site Uptime Monitioring : [https://www.pingdom.com/ Pingdom]
+* Site Uptime Monitoring : [https://www.pingdom.com/ Pingdom]
 * Speed Testing : [http://www.webpagetest.org/ WebPageTest.org]
 * CSS Checking : [http://csslint.net/ CSS Lint]
+
+Additional services:
+
+* User Testing : [http://www.usertesting.com/ UserTesting.com]
+* Testing Email : [http://litmus.com Litmus]
