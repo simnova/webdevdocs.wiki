@@ -7,7 +7,7 @@ Development Machine Setup:
 * Visual Studio 2012 (MSDN web installer)
 * Office Professional Plus 2013 (preview) 64 (MSDN)
 * Visio 2013 (preview) 64 (MSDN)
-* [http://www.fiddler2.com/fiddler2/ Fiddler2]
+* [http://www.fiddler2.com/fiddler2/ Fiddler4]
 * [http://www.sublimetext.com/2 Sublime Text]
 * [http://tortoisesvn.net/downloads.html Tortoise SVN]
 * [http://code.google.com/p/tortoisegit/ Tortoise GIT]
