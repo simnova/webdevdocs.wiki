@@ -25,6 +25,7 @@ Development Machine Setup:
 * Web : [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here]
 * Music : [http://support.apple.com/kb/DL1577 iTunes]
 * Other Browsers : [http://www.mozilla.org/en-US/firefox/new/?from=getfirefox FireFox]
+* Compression Software : [http://www.7-zip.org/ 7-Zip]
 * Cisco VPN
 
 TO make CiscoVPN work on windows 8: [http://social.technet.microsoft.com/Forums/en/W8ITProPreRel/thread/fe19ec2e-d1f3-4ffd-b9a5-1fdf464fcd32 source]
