@@ -24,7 +24,18 @@ Development Machine Setup:
 * Log Analysis : [http://www.microsoft.com/en-us/download/details.aspx?id=24659 LogParser]
 * Web : [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here]
 * Music : [http://support.apple.com/kb/DL1577 iTunes]
-* Other Browsers : [http://www.mozilla.org/en-US/firefox/new/?from=getfirefox FireFox] 
+* Other Browsers : [http://www.mozilla.org/en-US/firefox/new/?from=getfirefox FireFox]
+* Cisco VPN
+
+TO make CiscoVPN work on windows 8: [http://social.technet.microsoft.com/Forums/en/W8ITProPreRel/thread/fe19ec2e-d1f3-4ffd-b9a5-1fdf464fcd32 source]
+
+Open Registry editor by typingregedit in Run prompt
+* Browse to the Registry Key HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\CVirtA
+* Select the DisplayName to modify, and remove the leading characters from the value data upto "%;" i.e.
+** For x86, change the value data from something like "@oem8.inf,%CVirtA_Desc%;Cisco Systems VPN Adapter” to "Cisco Systems VPN Adapter”
+** For x64, change the value data from something like "@oem8.inf,%CVirtA_Desc%;Cisco Systems VPN Adapter for 64-bit Windows” to "Cisco Systems VPN Adapter for 64-bit Windows”
+* Try connecting again
+  
 
 Services:
 
