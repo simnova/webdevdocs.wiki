@@ -1,0 +1,27 @@
+Development Machine Setup:
+
+* Install Windows 8
+* Windows Update, turn of for all windows products
+* [http://kurtsh.com/2012/09/12/download-windows-8-elan-touchpad-drivers-for-some-samsung-series-9-ultrabooks/ Synaptics Touchpad for Windows 8]
+* Visual Studio 2010 (MSDN web installer)
+* Visual Studio 2012 (MSDN web installer)
+* Office Professional Plus 2013 (preview) 64 (MSDN)
+* Visio 2013 (preview) 64 (MSDN)
+* [http://www.fiddler2.com/fiddler2/ Fiddler2]
+* [http://www.sublimetext.com/2 Sublime Text]
+* [http://tortoisesvn.net/downloads.html Tortoise SVN]
+* [http://code.google.com/p/tortoisegit/ Tortoise GIT]
+* [http://www.jetbrains.com/resharper/ Resharper 7]
+* [http://www.skype.com/intl/en-us/get-skype/on-your-computer/windows/ Skype]
+* [http://www.trillian.im/ Trillian]
+
+Services:
+
+* Testing Email : [http://litmus.com Litmus]
+* Testing Web Pages : [https://spoon.net/browsers/ Spoon.net]
+* Bug Tracking : [http://www.jetbrains.com/youtrack/ YouTrack Hosted]
+* Source Control : Github
+* Task Management : [https://trello.com/ Trello]
+* Site Uptime Monitioring : [https://www.pingdom.com/ Pingdom]
+* Speed Testing : [http://www.webpagetest.org/ WebPageTest.org]
+* CSS Checking : [http://csslint.net/ CSS Lint]
