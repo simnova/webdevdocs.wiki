@@ -5,6 +5,7 @@ Development Machine Setup:
 * [http://kurtsh.com/2012/09/12/download-windows-8-elan-touchpad-drivers-for-some-samsung-series-9-ultrabooks/ Synaptics Touchpad for Windows 8]
 * Visual Studio 2010 (MSDN web installer)
 * Visual Studio 2012 (MSDN web installer)
+* SQL Tools
 * Office Professional Plus 2013 (preview) 64 (MSDN)
 * Visio 2013 (preview) 64 (MSDN)
 * [http://www.fiddler2.com/fiddler2/ Fiddler4]
