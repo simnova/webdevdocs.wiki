@@ -1,9 +1,9 @@
-
 === Settings to Apply to Web.config ===
 
 Main Web.conifg settings:
 
 ```xml
+ <system.web>
   <httpRuntime enableVersionHeader="false" />
   <customErrors mode="Off"/>
   <trace enabled="true" pageOutput="false" localOnly="false" requestLimit="2000" writeToDiagnosticsTrace="true" />
@@ -16,6 +16,7 @@ Main Web.conifg settings:
       </outputCacheProfiles>
     </outputCacheSettings>
   </caching>
+ </system.web>
 ```
 
 ```xml
