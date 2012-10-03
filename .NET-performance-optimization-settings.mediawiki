@@ -1,6 +1,9 @@
 Learn more about performance:
 * [http://stevesouders.com/ Steve Souders]
 ** [http://www.amazon.com/gp/product/0596522304/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0596522304&linkCode=as2&tag=simnova-20 Even Faster Web Sites: Performance Best Practices for Web Developers]
+* Measuring performance:
+** [http://www.webpagetest.org/ WebpageTest.org]
+** Browser Plugins : [http://developer.yahoo.com/yslow/ (Yahoo) YSlow] |[https://developers.google.com/speed/pagespeed/ (Google) PageSpeed]
 
 === Settings to Apply to Web.config ===
 
