@@ -2,7 +2,7 @@ Development Machine Setup:
 
 === Software Installs ===
 * Install Windows 8
-* Windows Update, turn of for all windows products
+* Windows Update, turn on for all windows products
 * [http://kurtsh.com/2012/09/12/download-windows-8-elan-touchpad-drivers-for-some-samsung-series-9-ultrabooks/ Synaptics Touchpad for Windows 8]
 * Visual Studio 2008 (MSDN)
 * Visual Studio 2010 (MSDN web installer)
