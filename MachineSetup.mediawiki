@@ -23,7 +23,7 @@ Development Machine Setup:
 ** then [http://code.google.com/p/tortoisegit/ Tortoise GIT] (default settings)
 * Developer Productivity Tools : [http://www.jetbrains.com/resharper/ Resharper 7], [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here]
 * Communications : [http://www.skype.com/intl/en-us/get-skype/on-your-computer/windows/ Skype], [http://www.trillian.im/ Trillian]
-* Screen Capture : [http://www.techsmith.com/snagit.html SnagIt] [http://www.techsmith.com/camtasia.html Camtasia Studio]
+* Screen Capture : [http://www.techsmith.com/snagit.html SnagIt], [http://www.techsmith.com/camtasia.html Camtasia Studio]
 * Password Generation : [http://sourceforge.net/projects/pwgen-win/ PWGen-win]
 * Log Analysis : [http://www.microsoft.com/en-us/download/details.aspx?id=24659 LogParser]
 * Comparison : [http://www.scootersoftware.com/ Beyond Compare], [http://www.red-gate.com/products/sql-development/sql-compare/ SQL Compare]
