@@ -8,7 +8,7 @@ Development Machine Setup:
 * Visual Studio 2010 (MSDN web installer)
 * Visual Studio 2012 (MSDN web installer)
 * [http://www.windowsazure.com/en-us/develop/downloads/ Azure SDK] 
-* SQL Tools
+* SQL Server Developer Edition (MSDN)
 * Office Professional Plus 2013 (preview) 64 (MSDN)
 * Visio 2013 (preview) 64 (MSDN)
 * [http://www.fiddler2.com/fiddler2/ Fiddler4]
