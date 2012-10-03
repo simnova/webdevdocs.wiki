@@ -2,10 +2,64 @@
 
 Main Web.conifg settings:
 
+==== Tracing ====
+Enable Tracing [http://msdn.microsoft.com/en-us/library/wwh16c6c(v=vs.100).aspx Learn More]
+```xml
+ <system.web>
+  <customErrors mode="Off"/>
+  <trace enabled="true" pageOutput="false" localOnly="false" requestLimit="2000" writeToDiagnosticsTrace="true" />
+ </system.web>
+```
+
+```xml
+  <system.diagnostics>
+    <trace autoflush="true" indentsize="4">
+      <listeners>
+        <add name="WebPageTraceListener" traceOutputOptions="ThreadId" type="System.Web.WebPageTraceListener, System.Web, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+      </listeners>
+    </trace>
+  </system.diagnostics>
+```
+
+Be sure to turn off tracing / detailed logging in production:
+Production Web.config Transform:
+
+```xml
+  <system.web>
+    <compilation xdt:Transform="RemoveAttributes(debug)" />
+    <trace xdt:Transform="SetAttributes(enabled)" enabled="false" />
+    <customErrors xdt:Transform="SetAttributes(mode)" enabled="On" />
+  </system.web>
+```
+
+==== Hiding IIS ====
+
 ```xml
  <system.web>
   <httpRuntime enableVersionHeader="false" />
-  <customErrors mode="Off"/>
+ </system.web>
+```
+
+```xml
+  <system.webServer>
+    <httpProtocol>
+      <customHeaders>
+        <remove name="X-Powered-By" />
+      </customHeaders>
+    </httpProtocol>
+    <modules runAllManagedModulesForAllRequests="true">
+      <add name="CloakHttpHeaderModule" type="PROJECTNAME.Web.CloakIIS.CloakHttpHeaderModule, PROJECTNAME.Web.CloakIIS, Version=1.0.0.0, Culture=neutral" />
+    </modules>
+  </system.webServer>
+```
+
+(note the above '''CloakHttpHeaderModule''' should be implemented as defined [http://consultingblogs.emc.com/howardvanrooijen/archive/2009/08/25/cloaking-your-asp-net-mvc-web-application-on-iis-7.aspx here] 
+
+
+==== Caching Output ====
+
+```xml
+ <system.web>
   <trace enabled="true" pageOutput="false" localOnly="false" requestLimit="2000" writeToDiagnosticsTrace="true" />
   <caching>
     <cache percentagePhysicalMemoryUsedLimit="60" />
@@ -29,18 +83,7 @@ Example of applying the output cache to a controller: [http://www.asp.net/mvc/tu
 ```
 
 
-
-
-```xml
-  <system.diagnostics>
-    <trace autoflush="true" indentsize="4">
-      <listeners>
-        <add name="WebPageTraceListener" traceOutputOptions="ThreadId" type="System.Web.WebPageTraceListener, System.Web, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-      </listeners>
-    </trace>
-  </system.diagnostics>
-```
-
+==== Enabling Compression ====
 
 ```xml
   <system.webServer>
@@ -61,20 +104,12 @@ Example of applying the output cache to a controller: [http://www.asp.net/mvc/tu
         <add mimeType="*/*" enabled="false" />
       </staticTypes>
     </httpCompression>
-    <httpProtocol>
-      <customHeaders>
-        <remove name="X-Powered-By" />
-      </customHeaders>
-    </httpProtocol>
-    <modules runAllManagedModulesForAllRequests="true">
-      <add name="CloakHttpHeaderModule" type="PROJECTNAME.Web.CloakIIS.CloakHttpHeaderModule, PROJECTNAME.Web.CloakIIS, Version=1.0.0.0, Culture=neutral" />
-    </modules>
   </system.webServer>
 ```
-(note the above '''CloakHttpHeaderModule''' should be implemented as defined [http://consultingblogs.emc.com/howardvanrooijen/archive/2009/08/25/cloaking-your-asp-net-mvc-web-application-on-iis-7.aspx here] 
 
 
 
+==== Ehnancing Web Service Calls ====
 
 ```xml
   <system.net>
@@ -90,14 +125,4 @@ Example of applying the output cache to a controller: [http://www.asp.net/mvc/tu
       <add address="*" maxconnection="48" />
     </connectionManagement>
   </system.net>
-```
-
-Production Web.config Transform:
-
-```xml
-  <system.web>
-    <compilation xdt:Transform="RemoveAttributes(debug)" />
-    <trace xdt:Transform="SetAttributes(enabled)" enabled="false" />
-    <customErrors xdt:Transform="SetAttributes(mode)" enabled="On" />
-  </system.web>
 ```
