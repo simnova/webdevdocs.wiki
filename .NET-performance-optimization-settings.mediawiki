@@ -19,6 +19,16 @@ Main Web.conifg settings:
  </system.web>
 ```
 
+Example of applying the output cache to a controller:
+
+```c#
+  [OutputCache(CacheProfile = "DefaultStaticCache")]
+  public ActionResult Index() {
+    return View();
+  }
+```
+
+
 ```xml
   <system.diagnostics>
     <trace autoflush="true" indentsize="4">
