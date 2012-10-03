@@ -15,9 +15,8 @@ Development Machine Setup:
 * GIT : 
 ** [http://code.google.com/p/msysgit/downloads/list?can=2&q=%22Full+installer+for+official+Git+for+Windows%22 GitForWindows] (choosing run git from windows command prompt, when asked, everything else default settings)
 ** then [http://code.google.com/p/tortoisegit/ Tortoise GIT] (default settings)
-* [http://www.jetbrains.com/resharper/ Resharper 7]
-* [http://www.skype.com/intl/en-us/get-skype/on-your-computer/windows/ Skype]
-* [http://www.trillian.im/ Trillian]
+* Developer Productivity Tools : [http://www.jetbrains.com/resharper/ Resharper 7], [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here]
+* Communications : [http://www.skype.com/intl/en-us/get-skype/on-your-computer/windows/ Skype], [http://www.trillian.im/ Trillian]
 * Adobe CS6
 * PNG Compression : [http://pnggauntlet.com/ PNG Gauntlet]
 * Screen Capture : [http://www.techsmith.com/snagit.html SnagIt] [http://www.techsmith.com/camtasia.html Camtasia Studio]
@@ -25,7 +24,7 @@ Development Machine Setup:
 * Password Generation : [http://sourceforge.net/projects/pwgen-win/ PWGen-win]
 * Log Analysis : [http://www.microsoft.com/en-us/download/details.aspx?id=24659 LogParser]
 * Comparison : [http://www.scootersoftware.com/ Beyond Compare], [http://www.red-gate.com/products/sql-development/sql-compare/ SQL Compare]
-* Web : [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here]
+
 * Music : [http://support.apple.com/kb/DL1577 iTunes]
 * Browsers : [https://www.google.com/intl/en/chrome/browser/ Chrome], [http://www.mozilla.org/en-US/firefox/new/?from=getfirefox FireFox]
 * Browser Plugins :
