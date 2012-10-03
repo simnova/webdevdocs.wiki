@@ -89,6 +89,15 @@ Example of applying the output cache to a controller: [http://www.asp.net/mvc/tu
   }
 ```
 
+If you have parameters to your method please use the following
+
+```c#
+  [OutputCache(CacheProfile = "DefaultStaticCache", VaryByParam = "id")]
+  public ActionResult Index(string id) {
+    return View();
+  }
+```
+
 
 ==== Enabling Compression ====
 
