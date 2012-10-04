@@ -21,7 +21,7 @@ Development Machine Setup:
 ** GIT : 
 *** [http://code.google.com/p/msysgit/downloads/list?can=2&q=%22Full+installer+for+official+Git+for+Windows%22 GitForWindows] (choosing run git from windows command prompt, when asked, everything else default settings)
 ** then [http://code.google.com/p/tortoisegit/ Tortoise GIT] (default settings)
-* Developer Productivity Tools : [http://www.jetbrains.com/resharper/ Resharper 7], [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here], [[.NET-backbone.js-setup-procedure|Node & Ruby]]
+* Developer Productivity Tools : [http://www.jetbrains.com/resharper/ Resharper 7], [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here], [[.NET-backbone.js-setup-procedure|Node & Ruby]], [http://visualstudiogallery.msdn.microsoft.com/a56eddd3-d79b-48ac-8c8f-2db06ade77c3 Image Optimizer extension]
 * Communications : [http://www.skype.com/intl/en-us/get-skype/on-your-computer/windows/ Skype], [http://www.trillian.im/ Trillian]
 * Screen Capture : [http://www.techsmith.com/snagit.html SnagIt], [http://www.techsmith.com/camtasia.html Camtasia Studio]
 * Password Generation : [http://sourceforge.net/projects/pwgen-win/ PWGen-win]
