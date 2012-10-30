@@ -44,7 +44,7 @@
 ## Generate docs by clicking on CreateDocs.bat in the assets directory.
 ## Use SCSS / Compass where makes sense (currently used for sprites)
 ### Run ms-bbb\msbbb\watch_sass_msbbb.bat to watch for changes in SCSS files to automatically generate CSS
-
+## When using bbb templates to edit styl css files, associate css syntax to styl files by : View -> Syntax -> Open all with current extension as --> CSS
 
 
 
