@@ -5,6 +5,8 @@ Development Machine Setup:
 * Windows Update, turn on for all windows products
 * [http://kurtsh.com/2012/09/12/download-windows-8-elan-touchpad-drivers-for-some-samsung-series-9-ultrabooks/ Synaptics Touchpad for Windows 8]
 * Visual Studio 2008, 2010, 2012 (MSDN)
+** Visual Studio Addins:
+*** [http://visualstudiogallery.msdn.microsoft.com/7f3bdc82-f418-41aa-ad15-f1d6f89df47a ASP.NET MVC NUnit]
 * Azure 
 ** SDK : [http://www.windowsazure.com/en-us/develop/downloads/ Azure SDK] 
 ** Tools: [http://www.cerebrata.com/Products/AzureDiagnosticsManager/ Azure Diagonstics Manager] [http://www.cloudberrylab.com/free-microsoft-azure-explorer.aspx CloudBerry Explorer]
