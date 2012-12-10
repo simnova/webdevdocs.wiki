@@ -32,6 +32,16 @@
 ## prefix all references marked with 'target release' in document with /content/dist/release/
 ## prefix all references marked with 'target debug' in document with /content/dist/debug/
 
+If using Jasmine Unit tests:
+# Copy /content/app/config.js to /content/test/jasmine/config.js
+## remove dependency on "main"
+## update path to require.config to <pre>/content/vendor/jam/require.config.js</pre>
+# Modify /content/test/jasmine/index.html 
+## remove Application Libs comment and references to jquery/lodash/backbone
+## update require src path to <pre>/content/vendor/js/libs/require.js</pre>
+## update require data-main to <pre>./config</pre>
+## modify require path for spec to <pre>../jasmine/spec</pre>
+
 
 
 ==== IN AREA ====
