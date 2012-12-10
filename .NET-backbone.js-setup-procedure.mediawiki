@@ -31,7 +31,7 @@
 ### issue command: bbb debug
 ### issue command: bbb release
 ## Create file called "create_css_docs.bat" in the Content directory
-### Add the following line in the batch file: <pre>styledocco -n "projectStyles" -o css_docs assets\css\</pre>
+### Add the following line in the batch file: <pre>styledocco -n "projectStyles" -o css_docs app\styles\</pre>
 ## Create file called "create_js_docs.bat" in the Content directory
 ### Add the following line in the batch file: <pre>yuidoc --outdir js_docs .</pre>
 ## navigate to root directory of solution, create file called "watch_sass_template.bat"
