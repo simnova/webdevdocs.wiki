@@ -41,6 +41,7 @@ If using Jasmine Unit tests:
 ## update require src path to <pre>/content/vendor/js/libs/require.js</pre>
 ## update require data-main to <pre>./config</pre>
 ## modify require path for spec to <pre>../jasmine/spec</pre>
+# Browse to content/test/jasmine/ to confirm tests work
 
 
 
