@@ -23,8 +23,22 @@
 # Create New MVC4 Project
 ## Update all defalut libraries (EF/jquery/Modernizr/etc..)
 
+==== AT ROOT ====
+# Navigate to Content Folder
+## (see steps in common below)
+# Copy content from index.html to /home/index.cshtml
+## prefix all references marked with 'target dummy' in document with /content/
+## prefix all references marked with 'target release' in document with /content/dist/release/
+## prefix all references marked with 'target debug' in document with /content/dist/debug/
+
+
+==== IN AREA ====
 # Create Area
 ## Create folder in area, Content
+(see steps in common below)
+
+==== COMMON ===
+
 ## open folder in windows explorer
 ## navigate to folder in the command prompt
 ### issue command: bbb init
