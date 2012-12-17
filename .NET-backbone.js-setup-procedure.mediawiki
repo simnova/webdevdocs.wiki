@@ -4,7 +4,7 @@
 # Install [http://nodejs.org/ node ]
 ## Install the following by typing the commands in a command prompt:
 ### Install grunt : <pre>npm install -g grunt</pre>
-### Install backbone boilerplate : <pre>npm install -g bbb</pre> (be sure to have GIT installed, follow instructions here [[MachineSetup]]
+### Install backbone boilerplate : <br/>(be sure to have GIT installed, follow instructions here [[MachineSetup]])<pre>npm install -g bbb</pre> 
 ### Install styledocco : <pre>npm install -g styledocco</pre>
 ### Install yuidocs : <pre>npm -g install yuidocjs</pre>
 ## If you already installed the above before, be sure it is up to date by running an update
