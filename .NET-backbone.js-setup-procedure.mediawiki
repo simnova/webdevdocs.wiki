@@ -10,7 +10,7 @@
 ## If you already installed the above before, be sure it is up to date by running an update
 ### Update Node: <pre>npm update -g n</pre>
 ### Update Global Packages: <pre>npm update -g</pre>
-# Install [http://rubyinstaller.org/ ruby]
+# Install [http://rubyinstaller.org/ ruby ]
 ## Select all of the following: 
 ### Install Tcl/Tk supprt
 ### Add Ruby executables to your PATH 
@@ -76,7 +76,7 @@ If using Jasmine Unit tests:
 ### Run ms-bbb\msbbb\watch_sass_msbbb.bat to watch for changes in SCSS files to automatically generate CSS
 ## When using bbb templates to edit styl css files, associate css syntax to styl files by : View -> Syntax -> Open all with current extension as --> CSS
 # Build Procedure
-## run BBB release or BBB debug and change references to output of those directories to have site reference compiled output.
+## run BBB release or BBB debug from the Content folder and change references to output of those directories to have site reference compiled output.
 
 
 
