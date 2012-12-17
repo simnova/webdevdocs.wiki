@@ -75,7 +75,8 @@ If using Jasmine Unit tests:
 ## Use SCSS / Compass where makes sense (currently used for sprites)
 ### Run ms-bbb\msbbb\watch_sass_msbbb.bat to watch for changes in SCSS files to automatically generate CSS
 ## When using bbb templates to edit styl css files, associate css syntax to styl files by : View -> Syntax -> Open all with current extension as --> CSS
-
+# Build Procedure
+## run BBB release or BBB debug and change references to output of those directories to have site reference compiled output.
 
 
 
