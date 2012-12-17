@@ -42,7 +42,7 @@ If using Jasmine Unit tests:
 ## update require data-main to <pre>./config</pre>
 ## modify require path for spec to <pre>../jasmine/spec</pre>
 # Browse to content/test/jasmine/ to confirm tests work
-
+# See COMMON section below:
 
 
 ==== IN AREA ==== 
@@ -51,6 +51,8 @@ If using Jasmine Unit tests:
 ## Create folder in area, Content
 (see steps in common below)
 ## edit content/app/app.js change <pre>root: "/"</pre> to include path to the directory
+# See COMMON section below:
+
 ==== COMMON ====
 
 ## open folder in windows explorer
