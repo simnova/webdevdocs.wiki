@@ -1,6 +1,6 @@
 === Prerequisites ===
 # Install [http://nuget.org/ NuGet]
-# Install [http://www.asp.net/mvc/mvc4 ASP.NET MVC 4] using web platform installer 
+# Install [http://www.asp.net/mvc/mvc4 ASP.NET MVC 4] using [http://www.microsoft.com/web/downloads/platform.aspx web platform installer] 
 # Install [http://nodejs.org/ node ]
 ## Install the following by typing the commands in a command prompt:
 ### Install grunt : <pre>npm install -g grunt</pre>
