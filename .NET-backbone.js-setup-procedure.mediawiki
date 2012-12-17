@@ -45,12 +45,13 @@ If using Jasmine Unit tests:
 
 
 
-==== IN AREA ====
+==== IN AREA ==== 
+(note this area is a work in progress)
 # Create Area
 ## Create folder in area, Content
 (see steps in common below)
 ## edit content/app/app.js change <pre>root: "/"</pre> to include path to the directory
-==== COMMON ===+
+==== COMMON ====
 
 ## open folder in windows explorer
 ## navigate to folder in the command prompt
