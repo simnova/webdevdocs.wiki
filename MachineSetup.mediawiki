@@ -54,7 +54,9 @@ Open Registry editor by typingregedit in Run prompt
 
 Services:
 
-* Testing Web Pages : [https://spoon.net/browsers/ Spoon.net]
+* Testing Web Pages : 
+** Budget: [https://spoon.net/browsers/ Spoon.net]
+** Full Featured: [http://www.browserstack.com/ BrowserStack]
 * Bug Tracking : [http://www.jetbrains.com/youtrack/ YouTrack Hosted]
 * Source Control : Github
 * Task Management : [https://trello.com/ Trello]
