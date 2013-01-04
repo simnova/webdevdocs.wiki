@@ -99,7 +99,7 @@ If you have parameters to your method please use the following
 
 
 ==== Enabling Compression (IIS7+) ====
-
+[http://www.iis.net/configreference/system.webserver/httpcompression Read More]
 ```xml
   <system.webServer>
     <urlCompression doDynamicCompression="true" dynamicCompressionBeforeCache="true" />
