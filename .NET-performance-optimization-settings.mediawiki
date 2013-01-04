@@ -67,7 +67,6 @@ Production Web.config Transform:
 
 ```xml
  <system.web>
-  <trace enabled="true" pageOutput="false" localOnly="false" requestLimit="2000" writeToDiagnosticsTrace="true" />
   <caching>
     <cache percentagePhysicalMemoryUsedLimit="60" />
     <outputCacheSettings>
