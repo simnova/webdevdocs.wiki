@@ -102,7 +102,6 @@ If you have parameters to your method please use the following
 
 ```xml
   <system.webServer>
-    <validation validateIntegratedModeConfiguration="false"/>
     <urlCompression doDynamicCompression="true" dynamicCompressionBeforeCache="true" />
     <httpCompression dynamicCompressionDisableCpuUsage="90" dynamicCompressionEnableCpuUsage="60">
       <scheme name="gzip" dll="%Windir%\system32\inetsrv\gzip.dll" />
