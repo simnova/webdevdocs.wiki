@@ -98,7 +98,7 @@ If you have parameters to your method please use the following
 ```
 
 
-==== Enabling Compression ====
+==== Enabling Compression (IIS7+) ====
 
 ```xml
   <system.webServer>
