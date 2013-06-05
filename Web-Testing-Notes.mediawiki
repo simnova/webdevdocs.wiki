@@ -1,0 +1,5 @@
+How to force screen resolutions in different browsers:
+
+* IE: F12, Tools --> Resize
+* Chrome: F12, Gear in lower right corner, Device metrics
+* Firefox: [https://addons.mozilla.org/en-us/firefox/addon/firesizer/|Firesizer plugin]
