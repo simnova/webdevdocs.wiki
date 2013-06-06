@@ -1,5 +1,12 @@
+
+=== Automated Testing ===
+* [http://docs.seleniumhq.org/ Selenium]
+** Cloud Based Automated Testing with Selenium [https://saucelabs.com/ SauceLabs]
+
+=== Screen Resolution Testing ===
 How to force screen resolutions in different browsers:
 
 * IE: F12, Tools --> Resize
 * Chrome: F12, Gear in lower right corner, Device metrics
-* Firefox: [https://addons.mozilla.org/en-us/firefox/addon/firesizer/|Firesizer plugin]
+* Firefox: [https://addons.mozilla.org/en-us/firefox/addon/firesizer/|Firesizer plugin] (free)
+* OSX Safari : [http://sixfoot1.com/safari-extensions/resizer/|Resizer plugin] (free)
