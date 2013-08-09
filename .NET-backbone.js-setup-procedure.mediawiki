@@ -2,6 +2,7 @@
 # Install [http://nuget.org/ NuGet]
 # Install [http://www.asp.net/mvc/mvc4 ASP.NET MVC 4] using [http://www.microsoft.com/web/downloads/platform.aspx web platform installer] 
 # Install [http://nodejs.org/ node ]
+## If behind a firewall, configure node to speak to the firewall by issueing the following commands:<pre>npm config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>npm config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
 ## Install the following by typing the commands in a command prompt:
 ### Install grunt : <pre>npm install -g grunt</pre>
 ### Install backbone boilerplate : <br/>(be sure to have GIT installed, follow instructions here [[MachineSetup]])<pre>npm install -g bbb</pre> 
