@@ -3,8 +3,8 @@
 ** Cloud Based Automated Testing with Selenium [https://saucelabs.com/ SauceLabs]
 
 === W3C Compliance Testing ===
-* Firefox - Install the [http://users.skynet.be/mgueury/mozilla/index.html|html validator plugin]
-* Chrome - Install the [https://chrome.google.com/webstore/detail/validity/bbicmjjbohdfglopkidebfccilipgeif/related?hl=en|Validity plugin]
+* Firefox - Install the [http://users.skynet.be/mgueury/mozilla/index.html html validator plugin]
+* Chrome - Install the [https://chrome.google.com/webstore/detail/validity/bbicmjjbohdfglopkidebfccilipgeif/related?hl=en Validity plugin]
 
 === Screen Resolution Testing ===
 How to force screen resolutions in different browsers:
