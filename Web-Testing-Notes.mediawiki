@@ -1,7 +1,9 @@
-
 === Automated Testing ===
 * [http://docs.seleniumhq.org/ Selenium]
 ** Cloud Based Automated Testing with Selenium [https://saucelabs.com/ SauceLabs]
+
+=== W3C Compliance Testing ===
+* Install the [http://users.skynet.be/mgueury/mozilla/index.html|html validator plugin] for Firefox
 
 === Screen Resolution Testing ===
 How to force screen resolutions in different browsers:
