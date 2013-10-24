@@ -1,6 +1,7 @@
 === Prerequisites ===
 # Install [http://nuget.org/ NuGet]
 # Install [http://www.asp.net/mvc/mvc4 ASP.NET MVC 4] using [http://www.microsoft.com/web/downloads/platform.aspx web platform installer] 
+# Install Git
 # Install [http://nodejs.org/ node ]
 ## If behind a firewall, configure node to speak to the firewall by issueing the following commands:<pre>npm config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>npm config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
 ## Install the following by typing the commands in a command prompt:
