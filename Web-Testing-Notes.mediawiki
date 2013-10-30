@@ -3,7 +3,7 @@
 ** Cloud Based Automated Testing with Selenium [https://saucelabs.com/ SauceLabs]
 
 === Performance Testing ===
-* [https://support.zendesk.com/entries/22914301-Generating-a-HAR-file-for-troubleshooting Create a HAR File] which can be analyzed by developers to determine performance issues.
+* [https://support.zendesk.com/entries/22914301-Generating-a-HAR-file-for-troubleshooting Create a HAR File] which can be [http://www.softwareishard.com/har/viewer/ analyzed] by developers to determine performance issues.
 
 === W3C Compliance Testing ===
 * Firefox - Install the [http://users.skynet.be/mgueury/mozilla/index.html html validator plugin]
