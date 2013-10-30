@@ -1,3 +1,3 @@
 Useful notes for web development
-* [[.NET-backbone.js-setup-procedure|.NET backbone.js Setup Procedure]]
-* [[.NET-performance-optimization-settings|.NET Performance Optimization Settings]]
+
+Go to [[_pages|Pages]] to see  a list of all the pages
