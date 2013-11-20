@@ -66,6 +66,8 @@ If using Jasmine Unit tests:
 #### give your project a name (i.e: bbb)
 #### choose your test framework (i prefer Jasmine, but any will do)
 #### choose your spacing preference: (i prefer Spaces(2))
+### issue command: bower install layoutmanager
+#### this may prompt you to chose between backbone 1.0.0 and 1.1, choose 1.1 and prefix selection with an exclamation mark '!'
 ### issue command: bbb debug
 ### issue command: bbb release
 ## Create file called "create_css_docs.bat" in the Content directory
