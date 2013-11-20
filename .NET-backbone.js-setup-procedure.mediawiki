@@ -62,7 +62,10 @@ If using Jasmine Unit tests:
 
 ## open folder in windows explorer
 ## navigate to folder in the command prompt
-### issue command: bbb init
+### issue command: yo bbb:app
+#### give your project a name (i.e: bbb)
+#### choose your test framework (i prefer Jasmine, but any will do)
+#### choose your spacing preference: (i prefer Spaces(2))
 ### issue command: bbb debug
 ### issue command: bbb release
 ## Create file called "create_css_docs.bat" in the Content directory
