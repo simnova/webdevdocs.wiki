@@ -26,6 +26,13 @@
 ## Update all defalut libraries (EF/jquery/Modernizr/etc..)
 
 ==== AT ROOT ====
+# Make a catchall root, this will allow your app to accept pushstate.
+<pre>
+            routes.MapRoute(
+                name: "CatchAll",
+                url: "{*url}",
+                defaults: new { controller = "Home", action = "Index" }
+</pre>
 # Navigate to Content Folder
 ## (see steps in common below)
 # Copy content from index.html to /home/index.cshtml
