@@ -7,7 +7,6 @@
 ## Install the following by typing the commands in a command prompt:
 ### Install [http://yeoman.io/ yeoman] (includes bower and grunt) : <pre>npm install -gq yo</pre> 
 ### Install [https://github.com/backbone-boilerplate/generator-bbb backbone generator] : <pre>npm install -gq generator-bbb</pre> 
-### (NOT NEEDED, installed with generator) Install [https://github.com/backbone-boilerplate/backbone-boilerplate/wiki backbone boilerplate]  : <pre>npm install -g backbone-boilerplate</pre>
 ### Install [http://jacobrask.github.io/styledocco/ styledocco] : <pre>npm install -g styledocco</pre>
 ### Install [http://yui.github.io/yuidoc/ yuidocs] : <pre>npm -g install yuidocjs</pre>
 ## If you already installed the above before, be sure it is up to date by running an update
