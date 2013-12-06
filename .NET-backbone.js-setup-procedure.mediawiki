@@ -5,9 +5,7 @@
 # Install [http://nodejs.org/ node ]
 ## If behind a firewall, configure node to speak to the firewall by issueing the following commands:<pre>npm config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>npm config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
 ## Install the following by typing the commands in a command prompt:
-### Install [http://yeoman.io/ yeoman] : <pre>npm install -gq yo</pre>
-### Install [http://bower.io/ bower] : <pre>npm install -gq bower</pre>
-### Install [http://gruntjs.com/ grunt] : <pre>npm install -g grunt-cli</pre>
+### Install [http://yeoman.io/ yeoman] (includes bower and grunt) : <pre>npm install -gq yo</pre> 
 ### Install [https://github.com/backbone-boilerplate/generator-bbb backbone generator] : <pre>npm install -gq generator-bbb</pre> 
 ### (NOT NEEDED, installed with generator) Install [https://github.com/backbone-boilerplate/backbone-boilerplate/wiki backbone boilerplate]  : <pre>npm install -g backbone-boilerplate</pre>
 ### Install [http://jacobrask.github.io/styledocco/ styledocco] : <pre>npm install -g styledocco</pre>
