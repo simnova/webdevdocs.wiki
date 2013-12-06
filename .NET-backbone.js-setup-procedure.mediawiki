@@ -86,6 +86,8 @@ If using Jasmine Unit tests:
 ### Run ms-bbb\msbbb\watch_sass_msbbb.bat to watch for changes in SCSS files to automatically generate CSS
 ## When using bbb templates to edit styl css files, associate css syntax to styl files by : View -> Syntax -> Open all with current extension as --> CSS
 # Build Procedure
+## Grunt is used for a handful of build activities: to run these, first open a node command prompt (start--> 
+### 
 ## run BBB release or BBB debug from the Content folder and change references to output of those directories to have site reference compiled output.
 
 
