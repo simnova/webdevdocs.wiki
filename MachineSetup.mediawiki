@@ -1,10 +1,12 @@
 Development Machine Setup:
+* http://chocolatey.org/
 
 === Software Installs ===
 * Install Windows 8
 * Windows Update, turn on for all windows products
 * [http://kurtsh.com/2012/09/12/download-windows-8-elan-touchpad-drivers-for-some-samsung-series-9-ultrabooks/ Synaptics Touchpad for Windows 8]
-* Visual Studio 2008, 2010, 2012 (MSDN)
+* Visual Studio 2013 (MSDN)
+<pre>cinst VisualStudio2013Ultimate</pre>
 ** Visual Studio Addins:
 *** [http://visualstudiogallery.msdn.microsoft.com/7f3bdc82-f418-41aa-ad15-f1d6f89df47a ASP.NET MVC NUnit]
 *** [http://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c GitTools for VS]
@@ -12,19 +14,22 @@ Development Machine Setup:
 ** SDK : [http://www.windowsazure.com/en-us/develop/downloads/ Azure SDK] 
 ** Tools: [http://www.cerebrata.com/Products/AzureDiagnosticsManager/ Azure Diagonstics Manager] [http://www.cloudberrylab.com/free-microsoft-azure-explorer.aspx CloudBerry Explorer]
 * SQL Server Developer Edition (MSDN)
-* Office Professional Plus 2013 (preview) 64 (MSDN)
+* Office Professional Plus 2013 64bit (MSDN)
 * Visio 2013 (preview) 64 (MSDN)
 * Graphics: 
 ** Adobe CS6
 ** PNG Compression : [http://pnggauntlet.com/ PNG Gauntlet]
 * Network Utilities: [http://www.fiddler2.com/fiddler2/ Fiddler4]
-* Text Editor: [http://www.sublimetext.com/2 Sublime Text]
+<pre>cinst fiddler4</pre>
+* Text Editor: [http://www.sublimetext.com/3 Sublime Text]
+<pre>cinst SublimeText3</pre>
 * Source Control:
 ** [http://tortoisesvn.net/downloads.html Tortoise SVN]
 ** GIT : 
 *** [http://code.google.com/p/msysgit/downloads/list?can=2&q=%22Full+installer+for+official+Git+for+Windows%22 GitForWindows] (choosing run git from windows command prompt, when asked, everything else default settings)
 ** then [http://code.google.com/p/tortoisegit/ Tortoise GIT] (default settings)
-* Developer Productivity Tools : [http://www.jetbrains.com/resharper/ Resharper 7], [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here], [[.NET-backbone.js-setup-procedure|Node & Ruby]], [http://visualstudiogallery.msdn.microsoft.com/a56eddd3-d79b-48ac-8c8f-2db06ade77c3 Image Optimizer extension]
+* Developer Productivity Tools : [http://www.jetbrains.com/resharper/ Resharper 8], [http://chrismcleod.me/2011/01/14/iis-express-website-here-shell-extension/ IIS Express Websie Here], [[.NET-backbone.js-setup-procedure|Node & Ruby]], [http://visualstudiogallery.msdn.microsoft.com/a56eddd3-d79b-48ac-8c8f-2db06ade77c3 Image Optimizer extension]
+<pre>cinst resharper</pre>
 * Communications : [http://www.skype.com/intl/en-us/get-skype/on-your-computer/windows/ Skype], [http://www.trillian.im/ Trillian]
 * Screen Capture : [http://www.techsmith.com/snagit.html SnagIt], [http://www.techsmith.com/camtasia.html Camtasia Studio]
 * Password Generation : [http://sourceforge.net/projects/pwgen-win/ PWGen-win]
