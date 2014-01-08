@@ -3,3 +3,6 @@ https://github.com/andrewdavey/postal
 
 Email testing:
 https://litmus.com
+
+Email Address Validation - See RFC822 - available in regex form
+http://mythic-beasts.com/~pdw/cgi-bin/emailvalidate
