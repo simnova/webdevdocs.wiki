@@ -9,7 +9,7 @@ Please follow the installation order as it appears.
 ### Choose the appropriate settings, "use browser settings" may work for you.
 # Download [http://ant.apache.org/bindownload.cgi Apache Ant] and extract to a directory on your computer. (example C:\util\ant\)
 ## Add a system variable '''ANT_HOME''' and point it to the directory containing the contents of the ANT directory
-## Download [http://developer.android.com/sdk/installing/studio.html Android Studio] and Install using default settings.
+# Download [http://developer.android.com/sdk/installing/studio.html Android Studio] and Install using default settings.
 # Download [http://nodejs.org/ Node] and Install (if you already have it installed, download and install again to update it)
 ## Update Node & Global Packages
 ### Update Node: <pre>npm update -g n</pre>
