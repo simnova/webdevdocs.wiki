@@ -1,2 +1,2 @@
-* Download [http://www.oracle.com/technetwork/java/javase/downloads/index.html JDK]- Java SE Development Kit  - Windows x64 - (latest edition) and Install using default options
-* Download [http://ant.apache.org/bindownload.cgi Apache Ant] and extract to a directory on your computer. (example C:\util\ant\)
+# Download [http://www.oracle.com/technetwork/java/javase/downloads/index.html JDK]- Java SE Development Kit  - Windows x64 - (latest edition) and Install using default options
+# Download [http://ant.apache.org/bindownload.cgi Apache Ant] and extract to a directory on your computer. (example C:\util\ant\)
