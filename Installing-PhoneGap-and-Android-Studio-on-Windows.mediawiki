@@ -10,6 +10,9 @@ Please follow the installation order as it appears.
 # Download [http://ant.apache.org/bindownload.cgi Apache Ant] and extract to a directory on your computer. (example C:\util\ant\)
 ## Add a system variable '''ANT_HOME''' and point it to the directory containing the contents of the ANT directory
 # Download [http://developer.android.com/sdk/installing/studio.html Android Studio] and Install using default settings.
+## Add a system variable '''ANDROID_HOME''' and point it to the directory containing the android sdk that's installed with Android Studio (example: C:\Users\jdoe\AppData\Local\Android\android-studio\sdk)
+## Add the following to your '''Path''' system variable:
+### ''';%ANDROID_HOME%\platform-tools;%ANDROID_HOME%\tools;'''
 # Download [http://nodejs.org/ Node] and Install (if you already have it installed, download and install again to update it)
 ## Update Node & Global Packages
 ### Update Node: <pre>npm update -g n</pre>
