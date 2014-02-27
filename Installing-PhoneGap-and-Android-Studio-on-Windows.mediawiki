@@ -15,9 +15,9 @@ Please follow the installation order as it appears.
 ## Add the following to your '''Path''' system variable:
 ### ''';%ANDROID_HOME%\platform-tools;%ANDROID_HOME%\tools;'''
 # Download [http://nodejs.org/ Node] and Install (if you already have it installed, download and install again to update it)
+## If behind a firewall, configure node to speak to the firewall by issuing the following commands:<pre>npm config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>npm config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
 ## Update Node & Global Packages
 ### Update Node: <pre>npm update -g n</pre>
 ### Update Global Packages: <pre>npm update -g</pre>
-## If behind a firewall, configure node to speak to the firewall by issuing the following commands:<pre>npm config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>npm config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
 # Install Cordova <pre>npm install -g cordova</pre>
 # Install Plugman <pre>npm install -g plugman</pre>
