@@ -2,6 +2,8 @@
 === ORDER MATTERS ===
 Please follow the installation order as it appears.
 
+* If you encounter issues when editing your path variables, please see [http://stackoverflow.com/a/4405155 this stack overflow post] for some good advise as how to prevent this issue.
+
 # Download [http://www.oracle.com/technetwork/java/javase/downloads/index.html JDK]- Java SE Development Kit  - Windows x64 - (latest edition) and Install using default options
 ## Add a system variable '''JAVA_HOME''' and point it to the directory containing the contents of the JDK (example C:\Program Files\Java\jdk1.7.0_51)
 ## Also add the same directory to the '''Path''' system variable.
