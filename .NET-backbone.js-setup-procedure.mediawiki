@@ -2,14 +2,14 @@
 # Install [http://nuget.org/ NuGet]
 # Install [http://www.asp.net/mvc/mvc4 ASP.NET MVC 4] using [http://www.microsoft.com/web/downloads/platform.aspx web platform installer] 
 # Install Git : follow instructions here [[MachineSetup]]
-# Install [http://nodejs.org/ node ]
+# Install [http://nodejs.org/ node ] (even if you already have it installed, install again to ensure it is current).
 ## If behind a firewall, configure node to speak to the firewall by issueing the following commands:<pre>npm config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>npm config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
 ## Install the following by typing the commands in a command prompt:
 ### Install [http://yeoman.io/ yeoman] (includes bower and grunt) : <pre>npm install -gq yo</pre> 
 ### Install [https://github.com/backbone-boilerplate/generator-bbb backbone generator] : <pre>npm install -gq generator-bbb</pre> 
 ### Install [http://jacobrask.github.io/styledocco/ styledocco] : <pre>npm install -g styledocco</pre>
 ### Install [http://yui.github.io/yuidoc/ yuidocs] : <pre>npm -g install yuidocjs</pre>
-## If you already installed the above before, be sure it is up to date by running an update
+## Ensure node is updated
 ### Update Node: <pre>npm update -g n</pre>
 ### Update Global Packages: <pre>npm update -g</pre>
 # Install [http://rubyinstaller.org/ ruby ]
