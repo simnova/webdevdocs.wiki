@@ -1,0 +1,2 @@
+* Install JDK - Java SE Development Kit  - Windows x64 - (latest edition) [http://www.oracle.com/technetwork/java/javase/downloads/index.html Link]
+* Download Apache ANT [ant.apache.org/bindownload.cgi Link] and extract to a directory on your computer.
