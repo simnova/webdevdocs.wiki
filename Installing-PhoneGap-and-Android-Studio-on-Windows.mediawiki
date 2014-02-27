@@ -1,4 +1,5 @@
-!!! ORDER MATTERS !!!
+= Install Procedure =
+=== ORDER MATTERS ===
 Please follow the installation order as it appears.
 
 # Download [http://www.oracle.com/technetwork/java/javase/downloads/index.html JDK]- Java SE Development Kit  - Windows x64 - (latest edition) and Install using default options
