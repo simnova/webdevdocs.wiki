@@ -1,3 +1,6 @@
+!!! ORDER MATTERS !!!
+Please follow the installation order as it appears.
+
 # Download [http://www.oracle.com/technetwork/java/javase/downloads/index.html JDK]- Java SE Development Kit  - Windows x64 - (latest edition) and Install using default options
 ## Add a system variable '''JAVA_HOME''' and point it to the directory containing the contents of the JDK (example C:\Program Files\Java\jdk1.7.0_51)
 ## If you have a Proxy Server, note proxy server settings and:
@@ -5,8 +8,9 @@
 ### General Tab --> Click '''Network Settings...'''
 ### Choose the appropriate settings, "use browser settings" may work for you.
 # Download [http://ant.apache.org/bindownload.cgi Apache Ant] and extract to a directory on your computer. (example C:\util\ant\)
-# Add a system variable '''ANT_HOME''' and point it to the directory containing the contents of the ANT directory
-# Dowload [http://nodejs.org/ Node] and Install (if you already have it installed, download and install again to update it)
+## Add a system variable '''ANT_HOME''' and point it to the directory containing the contents of the ANT directory
+## Download [http://developer.android.com/sdk/installing/studio.html Android Studio] and Install using default settings.
+# Download [http://nodejs.org/ Node] and Install (if you already have it installed, download and install again to update it)
 ## Update Node & Global Packages
 ### Update Node: <pre>npm update -g n</pre>
 ### Update Global Packages: <pre>npm update -g</pre>
