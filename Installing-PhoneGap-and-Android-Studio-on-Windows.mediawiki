@@ -16,7 +16,7 @@ Please follow the installation order as it appears.
 ### You should see something like : <pre>java version "1.7.0_51"</pre>
 # Download [http://ant.apache.org/bindownload.cgi Apache Ant] and extract to a directory on your computer. (example C:\util\ant\)
 ## Add a system variable '''ANT_HOME''' and point it to the directory containing the contents of the ANT directory
-## Add ''';%ANT_HOME%;''' to the '''Path''' system variable.
+## Add ''';%ANT_HOME%\bin;''' to the '''Path''' system variable.
 ## Validate Ant Install:
 ### From a command prompt enter the following <pre>ant -version</pre>
 ### You should see something like : <pre>Apache Ant(TM) version 1.9.3 compiled on December 23 2013</pre>
