@@ -6,7 +6,7 @@ Please follow the installation order as it appears.
 
 # Download [http://www.oracle.com/technetwork/java/javase/downloads/index.html JDK]- Java SE Development Kit  - Windows x64 - (latest edition) and Install using default options
 ## Add a system variable '''JAVA_HOME''' and point it to the directory containing the contents of the JDK (example C:\Program Files\Java\jdk1.7.0_51)
-## Add ''';%JAVA_HOME%;''' to the '''Path''' system variable.
+## Add ''';%JAVA_HOME%\bin;''' to the '''Path''' system variable.
 ## If you have a Proxy Server, note proxy server settings and:
 ### Start --> Type '''Java Control Panel'''
 ### General Tab --> Click '''Network Settings...'''
