@@ -21,8 +21,10 @@ Please follow the installation order as it appears.
 ### From a command prompt enter the following <pre>ant -version</pre>
 ### You should see something like : <pre>Apache Ant(TM) version 1.9.3 compiled on December 23 2013</pre>
 
-Update Global Packages: <pre>npm update -g</pre>
 # Download [http://developer.android.com/sdk/installing/studio.html Android Studio] and Install using default settings.
+## If you have a Proxy Server, note proxy server settings and open Android Studio:
+### File --> Settings --> (IDE Settings Section) --> HTTP Proxy
+### Make the appropriate selection for your environment.
 ## Add a system variable '''ANDROID_HOME''' and point it to the directory containing the android sdk that's installed with Android Studio (example: C:\Users\jdoe\AppData\Local\Android\android-studio\sdk)
 ## Add the following to your '''Path''' system variable:
 ### ''';%ANDROID_HOME%\platform-tools;%ANDROID_HOME%\tools;'''
