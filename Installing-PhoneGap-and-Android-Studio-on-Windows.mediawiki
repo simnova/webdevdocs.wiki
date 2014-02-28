@@ -28,6 +28,9 @@ Update Global Packages: <pre>npm update -g</pre>
 ### ''';%ANDROID_HOME%\platform-tools;%ANDROID_HOME%\tools;'''
 # Download [http://nodejs.org/ Node] and Install (if you already have it installed, download and install again to update it)
 ## If behind a firewall, configure node to speak to the firewall by issuing the following commands:<pre>npm config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>npm config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
+## Validate Node Install:
+### From a command prompt enter the following <pre>node --version</pre>
+### You should see something like : <pre>v0.10.26</pre>
 ## Update Node & Global Packages
 ### Update Node: <pre>npm update -g n</pre>
 ### Update Global Packages: <pre>npm update -g</pre>
