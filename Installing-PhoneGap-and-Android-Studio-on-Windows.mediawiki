@@ -20,6 +20,7 @@ Please follow the installation order as it appears.
 ## Validate Ant Install:
 ### From a command prompt enter the following <pre>ant -version</pre>
 ### You should see something like : <pre>Apache Ant(TM) version 1.9.3 compiled on December 23 2013</pre>
+### Troubleshooting: Unable to locate tools.jar (check to see if JAVA_HOME is set properly)
 
 # Download [http://developer.android.com/sdk/installing/studio.html Android Studio] and Install using default settings.
 ## If you have a Proxy Server, note proxy server settings and open Android Studio:
