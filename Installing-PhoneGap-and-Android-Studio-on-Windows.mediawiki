@@ -43,7 +43,7 @@ Please follow the installation order as it appears.
 === Create a New Android Project ===
 
 # In a command prompt, Navigate to a folder that will hold the project (example: C:\MobileApps)
-# Create a new project: <pre>cordova create MyFirstMobileApp com.companyName MyFirstMobileApp</pre>
+# Create a new project: <pre>cordova create MyFirstMobileApp com.companyName.MyFirstMobileApp MyFirstMobileApp</pre>
 # Navigate to the new project folder:  <pre>cd MyFirstMobileApp</pre>
 # Add the Android Platform:  <pre>cordova platform add android</pre>
 
