@@ -7,7 +7,7 @@ During development, it is perfectly acceptable to build and deploy an app direct
 *** This assumes you already have an Developer ID.
 
 ### Tools
-[Apple Developer](http://developer.apple.com)
+[Apple Developer](http://developer.apple.com)<br>
 XCode (5+)
 
 This document will cover the following topics:
