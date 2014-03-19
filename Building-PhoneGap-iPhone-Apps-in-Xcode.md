@@ -15,4 +15,4 @@ This document will cover the following topics:
 * Creating an archive.
 * Distributing the archive (creating the ipa package).
 
-Creating iOS App IDs (Apple Developer
+### Creating iOS App IDs (Apple Developer
