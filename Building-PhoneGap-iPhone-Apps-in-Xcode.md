@@ -8,6 +8,7 @@ During development, it is perfectly acceptable to build and deploy an app direct
 
 ### Tools
 [Apple Developer](http://developer.apple.com)
+XCode (5+)
 
 This document will cover the following topics:
 * Creating iOS App IDs.
