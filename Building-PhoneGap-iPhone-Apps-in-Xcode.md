@@ -1,4 +1,4 @@
-# [WORK IN PROGRESS]
+## [WORK IN PROGRESS]
 ### Overview
 Central to the process of iOS app distribution is the provisioning profile.  This is the file that is used to determine how an app can be distributed from Xcode:  directly to a device that is connected to the iMac (developer mode), to the App Store, or to to a specified number of devices that can receive the build without the AppStore (Ad Hoc Distribution).
 
