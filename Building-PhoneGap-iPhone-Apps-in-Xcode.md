@@ -11,7 +11,7 @@ During development, it is perfectly acceptable to build and deploy an app direct
 
 This document will cover the following topics:
 * Creating iOS App IDs.
-* Creating Certificates in Apple Developer Member Center.
+* Creating Certificates.
 * Adding devices.
 * Creating provisioning profiles.
 * Specifying provisioning profiles in Xcode (Build Settings).
@@ -19,3 +19,10 @@ This document will cover the following topics:
 * Distributing the archive (creating the ipa package).
 
 ### Creating iOS App IDs (Apple Developer)
+### Creating iOS App IDs (Apple Developer)
+### Creating Certificates (Apple Developer)
+### Adding devices (Apple Developer)
+### Creating provisioning profiles (Apple Developer)
+### Specifying provisioning profiles (Xcode)
+### Creating an archive (Xcode)
+### Distributing the archive (Xcode)
