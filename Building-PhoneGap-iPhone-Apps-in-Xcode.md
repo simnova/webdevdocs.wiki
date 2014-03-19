@@ -6,6 +6,8 @@ During development, it is perfectly acceptable to build and deploy an app direct
 
 *** This assumes you already have an Developer ID.
 
+[Apple Developer](http://developer.apple.com)
+
 This document will cover the following topics:
 * Creating iOS App IDs.
 * Creating Certificates in Apple Developer Member Center.
@@ -15,4 +17,4 @@ This document will cover the following topics:
 * Creating an archive.
 * Distributing the archive (creating the ipa package).
 
-### Creating iOS App IDs (Apple Developer
+### Creating iOS App IDs (Apple Developer)
