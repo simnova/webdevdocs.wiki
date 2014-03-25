@@ -6,7 +6,7 @@
 ## If behind a firewall, configure node to speak to the firewall by issueing the following commands:<pre>npm config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>npm config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
 ## Install the following by typing the commands in a command prompt:
 ### Install [http://yeoman.io/ yeoman] (includes bower and grunt) : <pre>npm install -gq yo</pre> 
-### Install [https://github.com/backbone-boilerplate/generator-bbb backbone generator] : <pre>npm install -gq generator-bbb</pre> 
+### Install [https://github.com/backbone-boilerplate/generator-bbb backbone generator] : <pre>npm install -g yo grunt-cli bower karma</pre> 
 ### Install [http://jacobrask.github.io/styledocco/ styledocco] : <pre>npm install -g styledocco</pre>
 ### Install [http://yui.github.io/yuidoc/ yuidocs] : <pre>npm -g install yuidocjs</pre>
 ## Ensure node is updated
