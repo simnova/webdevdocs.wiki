@@ -19,11 +19,12 @@ This document will cover the following topics:
 * Creating an archive.
 * Distributing the archive (creating the ipa package).
 
-### Creating iOS App IDs (Apple Developer)
-### Creating iOS App IDs (Apple Developer)
-### Creating Certificates (Apple Developer)
-### Adding devices (Apple Developer)
-### Creating provisioning profiles (Apple Developer)
+### Creating iOS App IDs (Apple Developer Portal)
+### Creating iOS App IDs (Apple Developer Portal)
+### Creating Certificates (Apple Developer Portal)
+### Adding devices (Apple Developer Portal)
+### Creating provisioning profiles (Apple Developer Portal)
+![Provisioning Profiles](https://raw.github.com/wiki/simnova/webdevdocs/Provisioning_profiles.png)
 ### Specifying provisioning profiles (Xcode)
 ### Creating an archive (Xcode)
 ### Distributing the archive (Xcode)
