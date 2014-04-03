@@ -48,6 +48,12 @@ Please follow the installation order as it appears.
 # Navigate to the new project folder:  <pre>cd MyFirstMobileApp</pre>
 # Add the Android Platform:  <pre>cordova platform add android</pre>
 
-=== Open the project in Android Studio ===
+=== Don't Open the project in Android Studio! ===
 
+# When pulling from source control, run clean.bat in cordova\platforms\android\cordova this may help relieve headaches!!!
+# Debug using android emulator:  <pre>cordova emulate android</pre>
+# Debug using attached android device:  <pre>cordova run android</pre>
+
+
+Ignore the following:
 # I'm feeling lazy, [http://www.tricedesigns.com/2013/05/16/phonegap-android-studio/ this page] has most of the steps. Just start with the "Welcome to Android Studio" screen shot and look at the screenshots, just choose the defaults if there's a mismatch, and you'll be good to go.
