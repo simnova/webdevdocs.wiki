@@ -65,7 +65,7 @@ Please follow the installation order as it appears.
 === Don't Open the project in Android Studio! ===
 
 
-# When pulling from source control, run clean.bat in cordova\platforms\android\cordova this may help relieve headaches!!!
+# When pulling from source control, make sure all files are '''not''' read only and run clean.bat in platforms\android\cordova and delete any local.properties files in any directories..this may help relieve headaches!!!
 # Debug using android emulator:  <pre>cordova emulate android</pre>
 # Debug using attached android device:  <pre>cordova run android</pre>
 
