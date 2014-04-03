@@ -48,7 +48,22 @@ Please follow the installation order as it appears.
 # Navigate to the new project folder:  <pre>cd MyFirstMobileApp</pre>
 # Add the Android Platform:  <pre>cordova platform add android</pre>
 
+=== Setup Android Emulator ===
+
+# Bring up android config:  <pre>android</pre>
+# In the packages tree, in the open Android x.x.x (APIxx) ...
+## Select Intel x86 Atom System Image
+# In the packages tree, in Extras..
+## Select Intel x86 Emulator Accelerator (HAXM)
+# Click the Install Packages button
+# Agree to any dialogs that come up.
+# While still in the android config, note the SDK Path, open windows explorer and navigate to that directory.
+# Navigate to extras\intel\Hardware_Accelerated_Execution_Manager and run IntelHaxm.exe
+# While still in the android config, choose tools->manage avds, switch to Device Definitions, select one, Click Create AVD, be sure to choose Intel Atom(x86) for CPU/ABI and in emulation options enable Use Host GPU, choose ok and close out..
+
+
 === Don't Open the project in Android Studio! ===
+
 
 # When pulling from source control, run clean.bat in cordova\platforms\android\cordova this may help relieve headaches!!!
 # Debug using android emulator:  <pre>cordova emulate android</pre>
