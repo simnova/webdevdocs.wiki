@@ -1,0 +1,3 @@
+Understanding Self Executing functions:
+http://markdalgleish.com/2011/03/self-executing-anonymous-functions/
+
