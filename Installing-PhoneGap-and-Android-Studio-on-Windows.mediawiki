@@ -68,7 +68,7 @@ Please follow the installation order as it appears.
 # When pulling from source control, make sure all files are '''not''' read only and run clean.bat in platforms\android\cordova and delete any local.properties files in any directories..this may help relieve headaches!!!
 # Debug using android emulator:  <pre>cordova emulate android</pre>
 # Debug using attached android device:  <pre>cordova run android</pre>
-# See cordova android debug output: <pre>adb logcat CordovaLog:D *:S</pre>
+# See cordova android debug output: <pre>adb start server</pre><pre>adb devices</pre><pre>adb logcat CordovaLog:D *:S</pre>
 
 Ignore the following:
 # I'm feeling lazy, [http://www.tricedesigns.com/2013/05/16/phonegap-android-studio/ this page] has most of the steps. Just start with the "Welcome to Android Studio" screen shot and look at the screenshots, just choose the defaults if there's a mismatch, and you'll be good to go.
