@@ -74,7 +74,7 @@ Please follow the installation order as it appears.
 # See cordova android debug output: <pre>adb start server</pre><pre>adb devices</pre><pre>adb logcat CordovaLog:D *:S</pre>
 # You can use Google Chrome Development tools to remotely inspect and debug javascript running on the device (KitKat +) or in the emulator. This is just wonderful!
 ## Update the [http://stackoverflow.com/a/22256804/107725 java code to enable remote debugging]
-## Start the ADB server: <pre>adb start server</pre>
+## Start the ADB server: <pre>adb start-server</pre>
 ## Open a new chrome window, enter the following url into the addres bar: <pre>chrome://inspect#devices</pre>
 
 
