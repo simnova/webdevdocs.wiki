@@ -21,7 +21,10 @@ Development Machine Setup:
 ** PNG Compression : [http://pnggauntlet.com/ PNG Gauntlet]
 * Network Utilities: [http://www.fiddler2.com/fiddler2/ Fiddler4]
 <pre>cinst fiddler4</pre>
-* Text Editor: [http://www.sublimetext.com/3 Sublime Text]
+* Text Editor: [http://www.sublimetext.com/ Sublime Text]
+** [https://sublime.wbond.net/installation#st2 Sublime Package Manager]
+*** HTML-CSS-JS Prettify
+*** JSHint Gutter
 <pre>cinst SublimeText3</pre>
 * Source Control:
 ** [http://tortoisesvn.net/downloads.html Tortoise SVN]
