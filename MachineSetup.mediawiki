@@ -8,6 +8,7 @@ Development Machine Setup:
 * Visual Studio 2013 (MSDN)
 <pre>cinst VisualStudio2013Ultimate</pre>
 ** Visual Studio Addins:
+*** [http://support.microsoft.com/kb/2600213 Multi-Targeting Pack for .NET]
 *** [http://visualstudiogallery.msdn.microsoft.com/7f3bdc82-f418-41aa-ad15-f1d6f89df47a ASP.NET MVC NUnit]
 *** [http://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c GitTools for VS]
 * Azure 
