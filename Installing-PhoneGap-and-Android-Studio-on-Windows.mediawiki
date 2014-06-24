@@ -40,6 +40,7 @@ Please follow the installation order as it appears.
 ### Update Global Packages: <pre>npm update -g</pre>
 # Install Cordova <pre>npm install -g cordova</pre>
 # Install Plugman <pre>npm install -g plugman</pre>
+## If behind a firewall, configure plugman to speak to the firewall by issuing the following commands:<pre>plugman config set proxy http://domain%5Cusername:password@ipaddress:port</pre><pre>plugman config set https-proxy http://domain%5Cusername:password@ipaddress:port</pre>
 
 === Create a New Android Project ===
 
