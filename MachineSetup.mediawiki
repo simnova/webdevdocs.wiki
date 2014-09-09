@@ -25,8 +25,8 @@ Development Machine Setup:
 <pre>cinst fiddler4</pre>
 * Text Editor: [http://www.sublimetext.com/ Sublime Text]
 ** [https://sublime.wbond.net/installation#st2 Sublime Package Manager]
-*** HTML-CSS-JS Prettify
-*** JSHint Gutter
+*** [https://sublime.wbond.net/packages/HTML-CSS-JS%20Prettify HTML-CSS-JS Prettify]
+*** [https://sublime.wbond.net/packages/JSHint%20Gutter JSHint Gutter]
 <pre>cinst SublimeText3</pre>
 * Source Control:
 ** [http://tortoisesvn.net/downloads.html Tortoise SVN]
