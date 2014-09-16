@@ -1,1 +1,1 @@
-Entity Framework 6 Support [https://community.oracle.com/message/12610898](Planned Release by End of Summer 2014)
+Entity Framework 6 Support [beta available by end of Summer 2014](https://community.oracle.com/message/12610898)]
