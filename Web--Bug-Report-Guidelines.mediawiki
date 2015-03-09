@@ -10,7 +10,7 @@ Be certain that repeating the steps consistently produce the error.
 * Be certain to clear your cache : [http://www.refreshyourcache.com/en/home/ instructions]
 
 * Browsers Used: note browser brand (i.e. Chrome / Firefox / Safari ), version, and on which operating system / device it was identified on. Be sure to note if you have any browser plugins installed, these may affect the site experience, be sure to disable all plugins and test without plugins
-** The following link helps identify your browser type and version [http://www.quirksmode.org/js/detect.html Link]
+** The following link helps identify your browser type and version [http://whichbrowser.net/ Link]
 
 * Legacy vs Modern browser, note if the browsers used are current version or one version prior. Anything two versions back is considered a legacy browser. Legacy browsers may not be supported and bugs logged against legacy browsers are typically prioritized lower than those for modern browsers. (even [http://support.google.com/mail/bin/answer.py?hl=en&answer=6557 google only supports current and prior versions of web browsers] on a rolling basis.
 
