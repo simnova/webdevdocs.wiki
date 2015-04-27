@@ -1,0 +1,1 @@
+using require js and unit tests [[details|http://www.zealake.com/2014/01/01/mocking-requirejs-modules-in-unit-tests/]]
