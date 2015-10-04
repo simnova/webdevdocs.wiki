@@ -38,6 +38,8 @@ Production Web.config Transform:
     <customErrors xdt:Transform="SetAttributes(mode)" enabled="On" />
   </system.web>
 ```
+==== Removing Unneeded View Engines ====
+http://blogs.msdn.com/b/marcinon/archive/2011/08/16/optimizing-mvc-view-lookup-performance.aspx
 
 ==== Hiding IIS ====
 
