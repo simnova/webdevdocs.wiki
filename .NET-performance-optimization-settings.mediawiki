@@ -41,6 +41,9 @@ Production Web.config Transform:
 ==== Removing Unneeded View Engines ====
 http://blogs.msdn.com/b/marcinon/archive/2011/08/16/optimizing-mvc-view-lookup-performance.aspx
 
+==== Precompiling ASP.NET MVC Views ====
+http://blogs.msdn.com/b/jimlamb/archive/2010/04/20/turn-on-compile-time-view-checking-for-asp-net-mvc-projects-in-tfs-build-2010.aspx
+
 ==== Hiding IIS ====
 
 ```xml
