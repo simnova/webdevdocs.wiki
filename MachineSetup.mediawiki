@@ -1,6 +1,7 @@
 Development Machine Setup:
 * http://chocolatey.org/
 
+*  [https://msdn.microsoft.com/en-us/library/dn771556.aspx adding proxy settings for visual studio]
 === Software Installs ===
 * Install Windows 8
 * Windows Update, turn on for all windows products
